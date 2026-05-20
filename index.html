@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Government Polytechnic College Perinthalmanna</title>
+    <meta name="description" content="Centre of Excellence in Technical Education. Offering diploma programs in Civil, Mechanical, Electronics, and Electrical Engineering.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@500;600;700;800&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader-content">
+            <div class="glow-ring"></div>
+            <div class="glow-ring"></div>
+            <h2 class="loader-text">INITIALIZING<span>_</span></h2>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Header / Navbar -->
+    <header id="header" class="glass-nav">
+        <div class="container navbar">
+            <div class="logo">
+                <a href="#hero">
+                    <h2>GPTC <span>Perinthalmanna</span></h2>
+                </a>
+            </div>
+            <nav class="nav-links">
+                <ul id="nav-list">
+                    <li><a href="#hero" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#departments">Departments</a></li>
+                    <li><a href="#facilities">Facilities</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-anime">
+        <div class="hero-bg-overlay"></div>
+        <div class="particles" id="particles-container">
+            <!-- Particles injected via JS or CSS -->
+        </div>
+        
+        <!-- Anime Characters Parallax Elements -->
+        <div class="anime-character char-left parallax-layer" data-speed="-2">
+            <img src="https://placehold.co/400x800/transparent/00f3ff?text=Anime+Student+L" alt="Anime Character Left">
+        </div>
+        <div class="anime-character char-right parallax-layer" data-speed="2">
+            <img src="https://placehold.co/500x900/transparent/bc13fe?text=Anime+Student+R" alt="Anime Character Right">
+        </div>
+
+        <div class="container hero-content parallax-layer" data-speed="1">
+            <div class="hero-badge fade-in-up">SYSTEM // ONLINE</div>
+            <h1 class="fade-in-up delay-1 glitched-text" data-text="Government Polytechnic College">Government Polytechnic College<br><span>Perinthalmanna</span></h1>
+            <p class="fade-in-up delay-2">Centre of Excellence in Technical Education</p>
+            <div class="hero-btns fade-in-up delay-3">
+                <a href="#departments" class="btn btn-neon">Explore Departments</a>
+                <a href="#courses" class="btn btn-outline-neon">Admission Details</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section glass-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>About Our Institution</h2>
+                <div class="title-underline neon-underline"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text fade-in-left glass-card">
+                    <p><strong>Government Polytechnic College Perinthalmanna</strong> is one of the leading polytechnic institutions in Kerala. Established in <strong>1961</strong> under the Directorate of Technical Education, Government of Kerala, the institution has a rich tradition in technical education and academic excellence.</p>
+                    <p>The institution is approved by AICTE and affiliated with the State Board of Technical Education Kerala.</p>
+                    <ul class="campus-details">
+                        <li><i class="fas fa-map-marker-alt glow-icon"></i> Located at Angadippuram, Malappuram District</li>
+                        <li><i class="fas fa-tree glow-icon"></i> Spread across approximately 21+ acres</li>
+                        <li><i class="fas fa-train glow-icon"></i> Near Angadippuram Railway Station</li>
+                    </ul>
+                </div>
+                <div class="about-image fade-in-right tech-border">
+                    <img src="https://placehold.co/600x400/0a0f1d/00f3ff?text=Cyber+Campus" alt="GPTC Campus" loading="lazy">
+                    <div class="tech-overlay-corner top-left"></div>
+                    <div class="tech-overlay-corner bottom-right"></div>
+                </div>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-card glass-panel tilt-element">
+                    <i class="fas fa-building glow-icon"></i>
+                    <div class="stat-number">
+                        <h3 class="counter" data-target="1961">0</h3>
+                    </div>
+                    <p>Established</p>
+                </div>
+                <div class="stat-card glass-panel tilt-element">
+                    <i class="fas fa-book-open glow-icon"></i>
+                    <div class="stat-number">
+                        <h3 class="counter" data-target="4">0</h3><span>+</span>
+                    </div>
+                    <p>Departments</p>
+                </div>
+                <div class="stat-card glass-panel tilt-element">
+                    <i class="fas fa-user-graduate glow-icon"></i>
+                    <div class="stat-number">
+                        <h3 class="counter" data-target="700">0</h3><span>+</span>
+                    </div>
+                    <p>Students</p>
+                </div>
+                <div class="stat-card glass-panel tilt-element">
+                    <i class="fas fa-globe glow-icon"></i>
+                    <div class="stat-number">
+                        <h3 class="counter" data-target="21">0</h3><span>+</span>
+                    </div>
+                    <p>Acres Campus</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Mission Section -->
+    <section id="vision-mission" class="section bg-mesh">
+        <div class="container">
+            <div class="vm-grid">
+                <div class="vm-card glass-card tilt-element fade-in-up">
+                    <div class="vm-icon neon-glow">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Our Vision</h3>
+                    <p>"To be a centre of excellence to mould technically competent engineers for industry expertise and social development."</p>
+                </div>
+                <div class="vm-card glass-card tilt-element fade-in-up delay-1">
+                    <div class="vm-icon neon-glow">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>Our Mission</h3>
+                    <ul>
+                        <li><i class="fas fa-check-circle neon-text"></i> Impart quality technical education and skills</li>
+                        <li><i class="fas fa-check-circle neon-text"></i> Develop engineering professionals</li>
+                        <li><i class="fas fa-check-circle neon-text"></i> Promote innovation and entrepreneurship</li>
+                        <li><i class="fas fa-check-circle neon-text"></i> Inculcate moral values and ethics</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Departments Section -->
+    <section id="departments" class="section glass-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Departments</h2>
+                <div class="title-underline neon-underline"></div>
+            </div>
+            <div class="departments-grid">
+                
+                <!-- Civil -->
+                <div class="dept-card glass-card tilt-element fade-in-up">
+                    <div class="card-glow"></div>
+                    <div class="dept-icon neon-ring">
+                        <i class="fas fa-city"></i>
+                    </div>
+                    <h3>Civil Engineering</h3>
+                    <p>Building the foundation of tomorrow with advanced infrastructure design and construction techniques.</p>
+                    <div class="hod-info">
+                        <img src="https://placehold.co/300x300/1e293b/00f3ff?text=HOD" alt="HOD Civil" loading="lazy">
+                        <div>
+                            <h4>Head of Department</h4>
+                            <span>Civil Engineering</span>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-outline-small-neon">Access Data</a>
+                </div>
+
+                <!-- Mechanical -->
+                <div class="dept-card glass-card tilt-element fade-in-up delay-1">
+                    <div class="card-glow"></div>
+                    <div class="dept-icon neon-ring">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Mechanical Engineering</h3>
+                    <p>Fostering innovation in machinery, automotive, and thermodynamic systems.</p>
+                    <div class="hod-info">
+                        <img src="https://placehold.co/300x300/1e293b/00f3ff?text=HOD" alt="HOD Mech" loading="lazy">
+                        <div>
+                            <h4>Head of Department</h4>
+                            <span>Mechanical Engineering</span>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-outline-small-neon">Access Data</a>
+                </div>
+
+                <!-- Electronics -->
+                <div class="dept-card glass-card tilt-element fade-in-up delay-2">
+                    <div class="card-glow"></div>
+                    <div class="dept-icon neon-ring">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3>Electronics Engineering</h3>
+                    <p>Empowering students with knowledge in circuits, communication, and embedded systems.</p>
+                    <div class="hod-info">
+                        <img src="https://placehold.co/300x300/1e293b/bc13fe?text=HOD" alt="HOD Electronics" loading="lazy">
+                        <div>
+                            <h4>Head of Department</h4>
+                            <span>Electronics Engineering</span>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-outline-small-neon">Access Data</a>
+                </div>
+
+                <!-- Electrical -->
+                <div class="dept-card glass-card tilt-element fade-in-up delay-3">
+                    <div class="card-glow"></div>
+                    <div class="dept-icon neon-ring">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Electrical & Electronics</h3>
+                    <p>Leading the charge in power generation, distribution, and smart grid technologies.</p>
+                    <div class="hod-info">
+                        <img src="https://placehold.co/300x300/1e293b/bc13fe?text=HOD" alt="HOD EEE" loading="lazy">
+                        <div>
+                            <h4>Head of Department</h4>
+                            <span>Electrical & Electronics</span>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-outline-small-neon">Access Data</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section id="facilities" class="section bg-mesh">
+        <div class="container">
+            <div class="section-title">
+                <h2>Campus Facilities</h2>
+                <div class="title-underline neon-underline"></div>
+            </div>
+            <div class="facilities-grid">
+                <div class="facility-card glass-panel tilt-element fade-in-up">
+                    <i class="fas fa-chalkboard-teacher glow-icon"></i>
+                    <h4>Smart Classrooms</h4>
+                </div>
+                <div class="facility-card glass-panel tilt-element fade-in-up">
+                    <i class="fas fa-desktop glow-icon"></i>
+                    <h4>Advanced Cyber Lab</h4>
+                </div>
+                <div class="facility-card glass-panel tilt-element fade-in-up">
+                    <i class="fas fa-book-reader glow-icon"></i>
+                    <h4>Digital Library</h4>
+                </div>
+                <div class="facility-card glass-panel tilt-element fade-in-up">
+                    <i class="fas fa-bed glow-icon"></i>
+                    <h4>Hostel Facilities</h4>
+                </div>
+                <div class="facility-card glass-panel tilt-element fade-in-up">
+                    <i class="fas fa-wifi glow-icon"></i>
+                    <h4>Hyper-Speed WiFi</h4>
+                </div>
+                <div class="facility-card glass-panel tilt-element fade-in-up">
+                    <i class="fas fa-running glow-icon"></i>
+                    <h4>Sports Complex</h4>
+                </div>
+                <div class="facility-card glass-panel tilt-element fade-in-up">
+                    <i class="fas fa-theater-masks glow-icon"></i>
+                    <h4>Holo-Auditorium</h4>
+                </div>
+                <div class="facility-card glass-panel tilt-element fade-in-up">
+                    <i class="fas fa-coffee glow-icon"></i>
+                    <h4>Cafeteria</h4>
+                </div>
+                <div class="facility-card glass-panel tilt-element fade-in-up">
+                    <i class="fas fa-lightbulb glow-icon"></i>
+                    <h4>Innovation Cell</h4>
+                </div>
+                <div class="facility-card glass-panel tilt-element fade-in-up">
+                    <i class="fas fa-tools glow-icon"></i>
+                    <h4>Workshop Labs</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="section glass-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Diploma Courses</h2>
+                <div class="title-underline neon-underline"></div>
+            </div>
+            <div class="table-responsive glass-card fade-in-up">
+                <table class="courses-table">
+                    <thead>
+                        <tr>
+                            <th>Program</th>
+                            <th>Duration</th>
+                            <th>Intake</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Diploma in Civil Engineering</td>
+                            <td>3 Years</td>
+                            <td>60</td>
+                            <td><span class="badge badge-neon">AICTE Approved</span></td>
+                        </tr>
+                        <tr>
+                            <td>Diploma in Mechanical Engineering</td>
+                            <td>3 Years</td>
+                            <td>60</td>
+                            <td><span class="badge badge-neon">AICTE Approved</span></td>
+                        </tr>
+                        <tr>
+                            <td>Diploma in Electronics Engineering</td>
+                            <td>3 Years</td>
+                            <td>60</td>
+                            <td><span class="badge badge-neon">AICTE Approved</span></td>
+                        </tr>
+                        <tr>
+                            <td>Diploma in Electrical & Electronics Engineering</td>
+                            <td>3 Years</td>
+                            <td>60</td>
+                            <td><span class="badge badge-neon">AICTE Approved</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="admission-cta glass-panel fade-in-up">
+                <div class="cta-glow"></div>
+                <h3>Ready to shape the future?</h3>
+                <p>Join our prestigious institution and gain the technical skills needed for a successful engineering career in the new era.</p>
+                <a href="#contact" class="btn btn-neon">Initialize Application</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Principal Message Section -->
+    <section id="principal" class="section bg-mesh">
+        <div class="container">
+            <div class="principal-layout glass-card">
+                <div class="principal-img fade-in-left">
+                    <img src="https://placehold.co/400x500/0a0f1d/bc13fe?text=Principal" alt="Principal" loading="lazy" class="tech-border">
+                </div>
+                <div class="principal-content fade-in-right">
+                    <i class="fas fa-quote-left quote-icon neon-text"></i>
+                    <h2>Principal's Message</h2>
+                    <p class="quote-text">"The institution is committed to academic excellence, infrastructure development, innovation, and student success. We strive to provide an environment that fosters critical thinking and prepares our students for global challenges in a rapidly evolving tech landscape."</p>
+                    <div class="principal-name">
+                        <h4>Principal Name</h4>
+                        <p class="neon-text">System Administrator / Principal</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Campus Life & Notice Board Section -->
+    <section id="campus-news" class="section glass-section">
+        <div class="container">
+            <div class="campus-news-grid">
+                
+                <!-- Campus Life -->
+                <div class="campus-life">
+                    <div class="section-title left-align">
+                        <h2>Campus Life</h2>
+                        <div class="title-underline neon-underline"></div>
+                    </div>
+                    <div class="activities-grid">
+                        <div class="activity-card glass-panel tilt-element">
+                            <img src="https://placehold.co/400x300/0a0f1d/00f3ff?text=NSS" alt="NSS" loading="lazy">
+                            <div class="activity-overlay">
+                                <h4>NSS Activities</h4>
+                            </div>
+                        </div>
+                        <div class="activity-card glass-panel tilt-element">
+                            <img src="https://placehold.co/400x300/0a0f1d/bc13fe?text=Tech+Events" alt="Tech Events" loading="lazy">
+                            <div class="activity-overlay">
+                                <h4>Technical Events</h4>
+                            </div>
+                        </div>
+                        <div class="activity-card glass-panel tilt-element">
+                            <img src="https://placehold.co/400x300/0a0f1d/00f3ff?text=Workshops" alt="Workshops" loading="lazy">
+                            <div class="activity-overlay">
+                                <h4>Workshops & Seminars</h4>
+                            </div>
+                        </div>
+                        <div class="activity-card glass-panel tilt-element">
+                            <img src="https://placehold.co/400x300/0a0f1d/bc13fe?text=Arts+Sports" alt="Arts & Sports" loading="lazy">
+                            <div class="activity-overlay">
+                                <h4>Arts & Sports</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Notice Board -->
+                <div class="notice-board">
+                    <div class="section-title left-align">
+                        <h2>System Logs</h2>
+                        <div class="title-underline neon-underline"></div>
+                    </div>
+                    <div class="notice-container glass-card">
+                        <div class="notice-marquee">
+                            <div class="notice-item">
+                                <span class="date neon-text">LOG: Oct 24, 2023</span>
+                                <p>First year diploma admission rank list published. Check the portal for details.</p>
+                            </div>
+                            <div class="notice-item">
+                                <span class="date neon-text">LOG: Oct 20, 2023</span>
+                                <p>Upcoming CyberTechFest '23 registration is now open for all departments.</p>
+                            </div>
+                            <div class="notice-item">
+                                <span class="date neon-text">LOG: Oct 15, 2023</span>
+                                <p>Semester exams schedule announced for second and third-year students.</p>
+                            </div>
+                            <div class="notice-item">
+                                <span class="date neon-text">LOG: Oct 10, 2023</span>
+                                <p>NSS blood donation camp scheduled for next week at the main auditorium.</p>
+                            </div>
+                            <div class="notice-item">
+                                <span class="date neon-text">LOG: Oct 05, 2023</span>
+                                <p>Workshop on AI and Machine Learning by Electronics Department.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section bg-mesh">
+        <div class="container">
+            <div class="section-title">
+                <h2>Visual Database</h2>
+                <div class="title-underline neon-underline"></div>
+            </div>
+            <div class="gallery-masonry">
+                <div class="gallery-item glass-panel fade-in-up">
+                    <img src="https://placehold.co/600x400/0a0f1d/00f3ff?text=Sector+1" alt="Gallery 1" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-crosshairs"></i></div>
+                </div>
+                <div class="gallery-item glass-panel fade-in-up delay-1">
+                    <img src="https://placehold.co/400x600/0a0f1d/bc13fe?text=Sector+2" alt="Gallery 2" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-crosshairs"></i></div>
+                </div>
+                <div class="gallery-item glass-panel fade-in-up delay-2">
+                    <img src="https://placehold.co/600x600/0a0f1d/00f3ff?text=Sector+3" alt="Gallery 3" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-crosshairs"></i></div>
+                </div>
+                <div class="gallery-item glass-panel fade-in-up">
+                    <img src="https://placehold.co/600x400/0a0f1d/bc13fe?text=Sector+4" alt="Gallery 4" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-crosshairs"></i></div>
+                </div>
+                <div class="gallery-item glass-panel fade-in-up delay-1">
+                    <img src="https://placehold.co/600x400/0a0f1d/00f3ff?text=Sector+5" alt="Gallery 5" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-crosshairs"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section glass-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Comm Link</h2>
+                <div class="title-underline neon-underline"></div>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info fade-in-left glass-card">
+                    <h3>Establish Connection</h3>
+                    <p>Feel free to reach out to our network for any inquiries regarding admissions, courses, or events.</p>
+                    
+                    <div class="contact-item">
+                        <div class="icon neon-ring"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4 class="neon-text">Coordinates</h4>
+                            <p>Government Polytechnic College Perinthalmanna<br>
+                               Near Railway Gate,<br>
+                               Angadippuram, Malappuram District,<br>
+                               Kerala - 679321</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="icon neon-ring"><i class="fas fa-phone-alt"></i></div>
+                        <div>
+                            <h4 class="neon-text">Voice Channel</h4>
+                            <p>04933 227253</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="icon neon-ring"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4 class="neon-text">Data Transmission</h4>
+                            <p>polypmna@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper fade-in-right glass-card">
+                    <form class="contact-form" onsubmit="event.preventDefault();">
+                        <h3>Send Data Packet</h3>
+                        <div class="form-group">
+                            <input type="text" placeholder="Designation (Name)" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Return Address (Email)" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Subject Protocol">
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Message Content" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-neon btn-block">Transmit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <h2>GPTC <span>Perinthalmanna</span></h2>
+                    <p>A centre of excellence in technical education aiming to mold technically competent engineers for industry and society in the futuristic era.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#hero">System Home</a></li>
+                        <li><a href="#about">About Data</a></li>
+                        <li><a href="#vision-mission">Directives</a></li>
+                        <li><a href="#facilities">Facilities</a></li>
+                        <li><a href="#contact">Comm Link</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Sectors</h3>
+                    <ul>
+                        <li><a href="#departments">Civil Engineering</a></li>
+                        <li><a href="#departments">Mechanical Engineering</a></li>
+                        <li><a href="#departments">Electronics Engineering</a></li>
+                        <li><a href="#departments">Electrical & Electronics</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-map">
+                    <h3>Location</h3>
+                    <div class="map-placeholder tech-border">
+                        <img src="https://placehold.co/300x200/0a0f1d/00f3ff?text=Radar+Map" alt="Map">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> Government Polytechnic College Perinthalmanna. All Rights Reserved.</p>
+                <p>Engineered for the Future</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
